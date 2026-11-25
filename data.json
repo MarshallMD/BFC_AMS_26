@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "event": "BFC Symposium Amsterdam 2026",
- "updatedAt": 1795542368045,
+ "updatedAt": 1795621355251,
  "vods": [
   {
    "id": "v1",
@@ -68,7 +68,7 @@
    "order": 7,
    "title": "Funding Growth and Attracting Institutional Capital",
    "date": "2026-11-24",
-   "released": false,
+   "released": true,
    "yt": "https://youtu.be/gEg8-ADlPk0",
    "x": "https://x.com/BitcoinForCorps/status/2125243276483567733?a=QdTpA33GBvsRdyzUR2U&s=20",
    "li": ""
@@ -78,9 +78,9 @@
    "order": 8,
    "title": "Bitcoin & the Autonomous Economy",
    "date": "2026-11-25",
-   "released": false,
-   "yt": "",
-   "x": "",
+   "released": true,
+   "yt": "https://youtu.be/G5jJAmJVvwU",
+   "x": "https://x.com/BitcoinForCorps/status/2125591774433288549",
    "li": ""
   },
   {
@@ -147,11 +147,11 @@
    "v3": "2026-11-12",
    "v4": "2026-11-17",
    "v5": "2026-11-18",
-   "v10": "2026-11-19"
+   "v10": "2026-11-19",
+   "v6": "2026-11-24",
+   "v7": "2026-11-25"
   },
   "vodOrder": [
-   "v6",
-   "v7",
    "v8",
    "v9",
    "v11"
@@ -170,7 +170,8 @@
     "v4": "https://youtu.be/wGVSPGcSVuk",
     "v5": "https://youtu.be/k_fzVl8RLHc",
     "v10": "https://youtu.be/sDZNNomSLrc",
-    "v6": "https://youtu.be/gEg8-ADlPk0"
+    "v6": "https://youtu.be/gEg8-ADlPk0",
+    "v7": "https://youtu.be/G5jJAmJVvwU"
    },
    "clip": {},
    "vodx": {
@@ -179,10 +180,11 @@
     "v3": "https://x.com/BitcoinForCorps/status/2120890736132444414?a=qKwrF94M9eSDYVLcdYM&s=20",
     "v4": "https://x.com/BitcoinForCorps/status/2122706054811189357?a=MJwWrvBQXNiJKvC-Ndo&s=20",
     "v10": "https://x.com/BitcoinForCorps/status/2123443539967140164",
-    "v6": "https://x.com/BitcoinForCorps/status/2125243276483567733?a=QdTpA33GBvsRdyzUR2U&s=20"
+    "v6": "https://x.com/BitcoinForCorps/status/2125243276483567733?a=QdTpA33GBvsRdyzUR2U&s=20",
+    "v7": "https://x.com/BitcoinForCorps/status/2125591774433288549"
    },
    "vodli": {}
   },
-  "updatedAt": 1795542368045
+  "updatedAt": 1795621355251
  }
 }
