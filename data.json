@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "event": "BFC Symposium Amsterdam 2026",
- "updatedAt": 1796222895960,
+ "updatedAt": 1796308399768,
  "vods": [
   {
    "id": "v1",
@@ -108,9 +108,9 @@
    "order": 11,
    "title": "Showcase: XCE",
    "date": "2026-12-03",
-   "released": false,
-   "yt": "",
-   "x": "",
+   "released": true,
+   "yt": "https://youtu.be/M-OiRhAnjHU",
+   "x": "https://x.com/BitcoinForCorps/status/2128497213080781277?a=CIDbXtdKFB4OEuKm41Y&s=20",
    "li": ""
   }
  ],
@@ -151,11 +151,10 @@
    "v6": "2026-11-24",
    "v7": "2026-11-25",
    "v8": "2026-12-01",
-   "v9": "2026-12-02"
+   "v9": "2026-12-02",
+   "v11": "2026-12-03"
   },
-  "vodOrder": [
-   "v11"
-  ],
+  "vodOrder": [],
   "order": null,
   "blackouts": [
    "2026-11-26"
@@ -173,7 +172,8 @@
     "v6": "https://youtu.be/gEg8-ADlPk0",
     "v7": "https://youtu.be/G5jJAmJVvwU",
     "v8": "https://youtu.be/uSKhp_R4ir0",
-    "v9": "https://youtu.be/bRJP6z6lAik"
+    "v9": "https://youtu.be/bRJP6z6lAik",
+    "v11": "https://youtu.be/M-OiRhAnjHU"
    },
    "clip": {},
    "vodx": {
@@ -185,10 +185,11 @@
     "v6": "https://x.com/BitcoinForCorps/status/2125243276483567733?a=QdTpA33GBvsRdyzUR2U&s=20",
     "v7": "https://x.com/BitcoinForCorps/status/2125591774433288549",
     "v8": "https://x.com/BitcoinForCorps/status/2127767653028897185?a=_Dcd1h0FMq-lnhv1G50&s=20",
-    "v9": "https://x.com/BitcoinForCorps/status/2128138595932221622"
+    "v9": "https://x.com/BitcoinForCorps/status/2128138595932221622",
+    "v11": "https://x.com/BitcoinForCorps/status/2128497213080781277?a=CIDbXtdKFB4OEuKm41Y&s=20"
    },
    "vodli": {}
   },
-  "updatedAt": 1796222895960
+  "updatedAt": 1796308399768
  }
 }
