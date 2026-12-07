@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "event": "BFC Symposium Amsterdam 2026",
- "updatedAt": 1796672122275,
+ "updatedAt": 1796681428768,
  "vods": [
   {
    "id": "v1",
@@ -182,7 +182,8 @@
      "x": "https://x.com/BitcoinForCorps/status/2128906182903706073?a=jYurRxDb5fhp5snqHoM&s=20"
     },
     "v2c1": {
-     "x": "https://x.com/BitcoinForCorps/status/2129990126025461929"
+     "x": "https://x.com/BitcoinForCorps/status/2129990126025461929",
+     "yt": "https://www.youtube.com/shorts/li-L0jvR2rs?feature=share"
     }
    },
    "vodx": {
@@ -199,6 +200,6 @@
    },
    "vodli": {}
   },
-  "updatedAt": 1796672122275
+  "updatedAt": 1796681428768
  }
 }
